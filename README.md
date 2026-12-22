@@ -1,6 +1,4 @@
-# medicinal-plant-classification
-Medicinal plant image classification using 6 CNN models and Vision Transformer (ViT)
-# Medicinal Plant Classification using Deep Learning & Vision Transformer (ViT)
+# Bangladeshi Medicinal Plant Classification Using CNNs and Vision Transformers with Attention-Based Analysis
 
 This project classifies **10 species of medicinal plants** using transfer learning and fine-tuning across **6 CNN architectures** (TensorFlow/Keras) and a **Vision Transformer (ViT)** model (PyTorch & Hugging Face Transformers). The notebook runs on a **Tesla T4 GPU** in Kaggle and compares **Frozen (feature extraction)** vs. **Fine-Tuned** performance on **Dataset-2 (`Medicinal Plant-Bijly-withBG`)**.
 
